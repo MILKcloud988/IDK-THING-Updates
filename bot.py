@@ -55,7 +55,7 @@ def get_latest_version():
     return version, download_url
 
 
-@tasks.loop(minutes=1)
+@tasks.loop(minutes=5)
 async def check_for_updates():
     global last_version
 
@@ -75,7 +75,7 @@ async def check_for_updates():
                 channel = await bot.fetch_channel(CHANNEL_ID)
 
             await channel.send(
-                f"🚀 **A new IDK THING update is available!**\n"
+                f"**A new IDK THING update is available!**\n"
                 f"**Version:** `{version}`\n"
                 f"**Release:** {update_url}"
             )
