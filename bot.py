@@ -55,7 +55,7 @@ def get_latest_version():
     return version, download_url
 
 
-@tasks.loop(minutes=5)
+@tasks.loop(minutes=0)
 async def check_for_updates():
     global last_version
 
