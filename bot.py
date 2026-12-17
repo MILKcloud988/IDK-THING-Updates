@@ -15,8 +15,8 @@ VERSION_URL = (
 )
 RELEASES_URL = f"https://github.com/{OWNER}/{REPOSITORY}/releases"
 
-DISCORD_TOKEN = os.getenv("MTU3ODM0NjE4NDIxNTYzNDAyMA.G4sVT2.Nlwrqz5DEPvu18iSBlZmSIxqyfXmQZzV7of-tU")
-DISCORD_CHANNEL_ID = os.getenv("1579451683929333831")
+DISCORD_TOKEN = os.getenv("")
+DISCORD_CHANNEL_ID = os.getenv("")
 
 if not DISCORD_TOKEN:
     raise RuntimeError("Missing DISCORD_TOKEN environment variable.")
